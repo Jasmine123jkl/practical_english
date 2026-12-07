@@ -1,0 +1,4 @@
+interface:
+  display_name: "Practical English"
+  short_description: "Learn English words through familiar usage and contrast"
+  default_prompt: "用 $practical-english 把这些词做成中文精学讲义，附英式音标、熟词引入和同情境近义词对照。"
